@@ -1,4 +1,4 @@
-## HI! 👋, Let's know me more. I'm Pauziah, QA Engineer!
+## HI! 👋, Let's know about me. I'm Pauziah, QA Engineer!
 
 You can find me in your life or You can Reach me on [Instagram](https://www.instagram.com/fauziiyaa._/). See ya 👌 📱!
 
