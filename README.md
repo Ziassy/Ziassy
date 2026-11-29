@@ -4,13 +4,21 @@ You can find me in your life or You can Reach me on [Instagram](https://www.inst
 
 **About My Personality**
 
-😻 My Hobbies are Writting & Reading 📚: also stalk everything that catch my eyes :D  
+🔍 **QA Engineer** passionate about software quality, testing, and automation.
 
-😻 Currently I explore Automation tools
+📚 A curious mind who loves reading, writing, and exploring anything that catches my attention.
 
-😻 I wanna be a real human 
+⚙️ Currently exploring test automation tools and continuously improving my technical skills.
 
-😻 Currently living in Bogor, West Java, Indonesia | Sweet Home 💒:
+🌱 Always learning, growing, and figuring out how to become a better human along the way.
+
+📍 Based in Bogor, West Java, Indonesia 🇮🇩
+
+### 💼 Let's Connect!
+
+✨ Open to **Freelance & Part-time QA opportunities**.
+
+📩 Feel free to reach out via email. Let's build better software together!
 
 &nbsp;
 
